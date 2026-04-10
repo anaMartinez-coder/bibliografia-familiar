@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background-color: #fdf6e3;
+  color: #3e3e3e;
+  font-family: Georgia, serif;
+}
+
+.encabezado {
+  background-color: white;
+  border-bottom: 1px solid #c8ccd1;
+  padding: 20px 40px;
+}
+
+.logo-area h1 {
+  font-size: 2rem;
+  color: #000;
+}
+
+.logo-area p {
+  color: #54595d;
+  margin-top: 5px;
+}
+
+.menu {
+  margin-top: 15px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #0645ad;
+  margin-right: 20px;
+  font-size: 0.95rem;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.contenedor {
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 20px;
+}
+
+.barra-lateral {
+  width: 260px;
+  background-color: #ffffff;
+  border: 1px solid #c8ccd1;
+  padding: 20px;
+  height: fit-content;
+}
+
+.barra-lateral h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eaecf0;
+  padding-bottom: 5px;
+}
+
+.barra-lateral ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.barra-lateral li {
+  margin-bottom: 8px;
+}
+
+.barra-lateral a {
+  text-decoration: none;
+  color: #0645ad;
+}
+
+.barra-lateral a:hover {
+  text-decoration: underline;
+}
+
+.contenido-principal {
+  flex: 1;
+  background-color: #ffffff;
+  border: 1px solid #c8ccd1;
+  padding: 30px;
+}
+
+.contenido-principal article {
+  margin-bottom: 40px;
+}
+
+.contenido-principal h2 {
+  font-size: 1.8rem;
+  border-bottom: 1px solid #a2a9b1;
+  margin-bottom: 15px;
+  padding-bottom: 5px;
+}
+
+.contenido-principal p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tarjeta {
+  width: 280px;
+  border: 1px solid #c8ccd1;
+  background-color: #f8f9fa;
+  padding: 15px;
+}
+
+.tarjeta h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.tarjeta a {
+  text-decoration: none;
+  color: #0645ad;
+}
+
+.tarjeta a:hover {
+  text-decoration: underline;
+}
+
+.imagen-principal {
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid #c8ccd1;
+  display: block;
+  margin: 15px 0;
+}
+
+.pie-pagina {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #c8ccd1;
+  background-color: #ffffff;
+  margin-top: 20px;
+  color: #54595d;
+}
+
+@media (max-width: 900px) {
+  .contenedor {
+    flex-direction: column;
+  }
+
+  .barra-lateral {
+    width: 100%;
+  }
+
+  .tarjetas {
+    flex-direction: column;
+  }
+
+  .tarjeta {
+    width: 100%;
+  }
+}
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #f6f6f6;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #ffffff;
+  padding: 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+h1 {
+  margin: 0;
+}
+
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #0645ad;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 80%;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+ul {
+  line-height: 1.8;
+}
+.foto-lado {
+  width: 80px;
+  max-width: 220px;
+  height: auto;
+  float: right;
+  margin: 10px 0 10px 20px;
+  border-radius: 10px;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f9fa;
+  color: #202122;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+  color: #0645ad;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.encabezado-wiki {
+  border-bottom: 1px solid #a2a9b1;
+  background: white;
+  padding: 18px 30px;
+}
+
+.marca {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.submarca {
+  color: #54595d;
+  margin-top: 4px;
+}
+
+.pagina-wiki {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 220px 1fr 300px;
+  gap: 20px;
+  padding: 20px;
+}
+
+.indice-wiki,
+.infobox {
+  background: white;
+  border: 1px solid #a2a9b1;
+  padding: 15px;
+  height: fit-content;
+}
+
+.indice-wiki h3,
+.infobox h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #eaecf0;
+  padding-bottom: 6px;
+}
+
+.indice-wiki ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 10px 0 20px;
+}
+
+.indice-wiki li {
+  margin-bottom: 10px;
+}
+
+.articulo-wiki {
+  background: white;
+  border: 1px solid #a2a9b1;
+  padding: 25px 30px;
+}
+
+.articulo-wiki h1 {
+  font-size: 2.2rem;
+  font-weight: normal;
+  margin-top: 0;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 8px;
+}
+
+.articulo-wiki h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  border-bottom: 1px solid #eaecf0;
+  padding-bottom: 5px;
+  margin-top: 28px;
+}
+
+.articulo-wiki p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.nota-articulo {
+  color: #54595d;
+  font-style: italic;
+}
+
+.infobox {
+  font-size: 0.95rem;
+}
+
+.foto-infobox {
+  width: 100%;
+  height: auto;
+  border: 1px solid #c8ccd1;
+  margin-bottom: 12px;
+}
+
+.infobox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox th,
+.infobox td {
+  border-top: 1px solid #eaecf0;
+  padding: 8px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.infobox th {
+  width: 40%;
+}
+
+.foto-abuelo,
+.foto-abuela {
+  float: right;
+  width: 180px;
+  margin: 0 0 10px 20px;
+  border: 1px solid #c8ccd1;
+}
+
+@media (max-width: 1100px) {
+  .pagina-wiki {
+    grid-template-columns: 1fr;
+  }
+
+  .foto-abuelo,
+  .foto-abuela {
+    float: none;
+    display: block;
+    margin: 10px auto;
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  background-image: url("img/fondo.jpg"); /* tu imagen */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
